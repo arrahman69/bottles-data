@@ -1,1 +1,53 @@
+[
+  {
+    "id": 1,
+    "name": "Aquafina",
+    "brand": "PepsiCo",
+    "capacity": "500ml",
+    "price": 15,
+    "material": "Plastic",
+    "reusable": false,
+    "image": "https://www.aquafina.com/sites/aquafina/files/2020-06/Aquafina-20oz-bottle.png"
+  },
+  {
+    "id": 2,
+    "name": "Kinley",
+    "brand": "Coca-Cola",
+    "capacity": "1L",
+    "price": 20,
+    "material": "Plastic",
+    "reusable": false,
+    "image": "https://www.coca-colaindia.com/content/dam/journey/in/en/private/brands/kinley/kinley-1l.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Bisleri",
+    "brand": "Bisleri International",
+    "capacity": "2L",
+    "price": 35,
+    "material": "Plastic",
+    "reusable": false,
+    "image": "https://www.bisleri.com/media/catalog/product/b/i/bisleri_2l_1.png"
+  },
+  {
+    "id": 4,
+    "name": "Milton Thermosteel",
+    "brand": "Milton",
+    "capacity": "750ml",
+    "price": 499,
+    "material": "Stainless Steel",
+    "reusable": true,
+    "image": "https://m.media-amazon.com/images/I/61B1g8J4rHL._SX679_.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Tupperware Eco Bottle",
+    "brand": "Tupperware",
+    "capacity": "1L",
+    "price": 350,
+    "material": "Plastic (BPA Free)",
+    "reusable": true,
+    "image": "https://m.media-amazon.com/images/I/71ncuHGFclL._SX679_.jpg"
+  }
+]
 
